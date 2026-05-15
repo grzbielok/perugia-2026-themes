@@ -1,0 +1,45 @@
+# --- Secrets (never commit) ---
+.env
+.env.*
+.zshenv
+*.secret
+**/credentials.json
+
+# --- Caches & build artifacts ---
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.claude/
+
+# --- Embedding caches (regeneratable, large) ---
+*_embeddings.npy
+*_embeddings.meta.json
+
+# --- Large raw data (regeneratable via scraper) ---
+ijf26_sessions.json
+ijf26_sessions.backup.json
+ijf26_sessions.before-summaries.json
+ijf26_sessions.before-*.json
+
+# --- Run logs ---
+*.log
+*_log.txt
+full_run.log
+
+# --- Push artifacts (local-only run state) ---
+push_plan.json
+push_progress.json
+push_log.txt
+
+# --- Dry-run scratch files (keep only the slim/full reports) ---
+dryrun_clusters.json
+dryrun_clusters.html
+dryrun_themes.json
+
+# --- HTML duplicate (kept in repo only as index.html) ---
+full_clusters.html
+
+# --- macOS junk ---
+.AppleDouble
+.LSOverride
